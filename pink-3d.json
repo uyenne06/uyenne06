@@ -1,0 +1,10 @@
+{
+  "type": "normal",
+  "backgroundColor": "#1F1420",
+  "foregroundColor": "#F2DCE6",
+  "strongColor": "#E8A0BF",
+  "weakColor": "#9C7A8B",
+  "radarColor": "#E8A0BF",
+  "growingAnimation": true,
+  "contribColors": ["#2D1B27", "#4A2338", "#7A3B58", "#B4637F", "#E8A0BF"]
+}
