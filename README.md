@@ -43,16 +43,6 @@ At work I contribute to **BMT AI Construction**, a construction-intelligence Saa
 
 I care about the details users notice: spacing, states, theming, localization — and code that stays readable as the product grows.
 
-```ts
-const uyen = {
-  role: "Frontend Developer Intern @ VNZ Company",
-  studying: "Software Engineering @ FPT University HCMC",
-  stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-  caresAbout: ["spacing", "states", "theming", "localization"],
-  openTo: ["Frontend Opportunities", "Team Projects", "UI Collaboration"],
-} as const;
-```
-
 <br/>
 
 <div align="center">
@@ -148,19 +138,6 @@ Building the frontend of the company's construction-intelligence product in a re
 - **[SAVICO AI](https://github.com/uyenne06/savico-ai)** · `Next.js 16` `React 19` `TypeScript` `Tailwind CSS v4`: An AI tool where users **photograph a land plot, enter their requirements and receive AI-generated drawings, renderings, cost estimates and construction documents**. Built around a three-step flow (input → estimate → construction documents), plus a home page, knowledge library, guide and personal dashboard — 11 screens in total. Talks to a separate .NET REST API, supports light / dark themes and Vietnamese / English. I maintain the [preview deployment](https://github.com/uyenne06/savico-ai-preview) repository.
 - **[RitualCatalog](https://github.com/uyenne06/RitualCatalog)** · `React` `TypeScript` `Vite` `shadcn/ui` `Playwright`: Catalog web app with component-driven UI, **end-to-end tests with Playwright**, a GitHub Actions workflow and continuous deployment on Vercel. [Live demo](https://ritual-catalog-rosy.vercel.app) <!-- TODO: thêm 1 câu catalog này về gì -->
 
-<details>
-<summary><b>✨ SAVICO AI · how the three-step flow works</b></summary>
-
-<br/>
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#FBE4EE','primaryTextColor':'#1F1420','primaryBorderColor':'#B4637F','lineColor':'#B4637F'}}}%%
-flowchart LR
-    A["📸 Input<br/>land photo + requirements"] --> B["💰 Estimate"] --> C["📐 Construction documents"]
-```
-
-</details>
-
 ### Engineering Practice
 
 - **[Math Utility](https://github.com/uyenne06/math-util)** · `Java` `Maven` `JUnit` `GitHub Actions`: A Maven project that re-implements part of the standard JDK math library, developed with **Test-Driven Development (TDD)** and **Data-Driven Testing (DDT)** in JUnit, with automated test runs on every push through a CI pipeline.
@@ -196,21 +173,7 @@ Areas of focus: `Component Architecture` &nbsp;`Design Systems` &nbsp;`Responsiv
 
 <div align="center">
 
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1F1420?style=for-the-badge&logo=typescript&logoColor=E8A0BF"/>
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1F1420?style=for-the-badge&logo=javascript&logoColor=E8A0BF"/>
-<img alt="React" src="https://img.shields.io/badge/React-1F1420?style=for-the-badge&logo=react&logoColor=E8A0BF"/>
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-1F1420?style=for-the-badge&logo=nextdotjs&logoColor=E8A0BF"/>
-<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-1F1420?style=for-the-badge&logo=tailwindcss&logoColor=E8A0BF"/>
-<img alt="Vite" src="https://img.shields.io/badge/Vite-1F1420?style=for-the-badge&logo=vite&logoColor=E8A0BF"/>
-<img alt="HTML5" src="https://img.shields.io/badge/HTML5-1F1420?style=for-the-badge&logo=html5&logoColor=E8A0BF"/>
-<img alt="CSS" src="https://img.shields.io/badge/CSS-1F1420?style=for-the-badge&logo=css&logoColor=E8A0BF"/>
-<img alt="Java" src="https://img.shields.io/badge/Java-1F1420?style=for-the-badge&logo=openjdk&logoColor=E8A0BF"/>
-<img alt="Maven" src="https://img.shields.io/badge/Maven-1F1420?style=for-the-badge&logo=apachemaven&logoColor=E8A0BF"/>
-<img alt="Git" src="https://img.shields.io/badge/Git-1F1420?style=for-the-badge&logo=git&logoColor=E8A0BF"/>
-<img alt="GitHub" src="https://img.shields.io/badge/GitHub-1F1420?style=for-the-badge&logo=github&logoColor=E8A0BF"/>
-<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-1F1420?style=for-the-badge&logo=githubactions&logoColor=E8A0BF"/>
-<img alt="Vercel" src="https://img.shields.io/badge/Vercel-1F1420?style=for-the-badge&logo=vercel&logoColor=E8A0BF"/>
-<img alt="IntelliJ IDEA" src="https://img.shields.io/badge/IntelliJ_IDEA-1F1420?style=for-the-badge&logo=intellijidea&logoColor=E8A0BF"/>
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,html,css,java,maven,git,github,githubactions,vercel,idea&theme=dark&perline=15" />
 
 <br/><br/>
 
@@ -281,14 +244,10 @@ Areas of focus: `Component Architecture` &nbsp;`Design Systems` &nbsp;`Responsiv
 
 <div align="center">
 
-Open to · Frontend Opportunities · Team Projects · UI Collaboration
+<sub>Open to · Frontend Opportunities · Team Projects · UI Collaboration</sub>
 
-<br/><br/>
+[![Connect on GitHub](https://img.shields.io/badge/Connect_on_GitHub_→_uyenne06-E8A0BF?style=flat-square&labelColor=1F1420)](https://github.com/uyenne06)
 
-[![](https://img.shields.io/badge/Connect_on_GitHub_→_uyenne06-E8A0BF?style=for-the-badge&labelColor=1F1420)](https://github.com/uyenne06)
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B4637F,50:4A2338,100:1F1420&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B4637F,50:4A2338,100:1F1420&height=60&section=footer" width="100%"/>
 
 </div>
