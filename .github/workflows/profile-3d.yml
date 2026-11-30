@@ -18,6 +18,17 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: uyenne06
           SETTING_JSON: pink-3d.json
+      - name: Remove star and fork counts
+        run: |
+          python3 - <<'PY'
+          import glob, re
+          pat = r'<g transform="translate\([^)]*\), scale\(2\)"><path [^>]*></path></g><text [^>]*>[^<]*<title>[^<]*</title></text>'
+          for f in glob.glob('profile-3d-contrib/*.svg'):
+              s = open(f, encoding='utf-8').read()
+              s, n = re.subn(pat, '', s)
+              print(f, 'removed', n)
+              open(f, 'w', encoding='utf-8').write(s)
+          PY
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
