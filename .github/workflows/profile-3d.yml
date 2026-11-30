@@ -26,6 +26,7 @@ jobs:
           for f in glob.glob('profile-3d-contrib/*.svg'):
               s = open(f, encoding='utf-8').read()
               s, n = re.subn(pat, '', s)
+              s = re.sub(r'<text [^>]*>[^<]*</text><text [^>]*>contributions</text>', '', s)
               print(f, 'removed', n)
               open(f, 'w', encoding='utf-8').write(s)
           PY
