@@ -16,17 +16,22 @@
 ![Location](https://img.shields.io/badge/Location-Ho_Chi_Minh_City,_VN-3A2230?style=flat-square&labelColor=1F1420)&ensp;
 ![University](https://img.shields.io/badge/University-FPT_University-3A2230?style=flat-square&labelColor=1F1420)&ensp;
 ![Now](https://img.shields.io/badge/Now-Frontend_Intern_%40_VNZ_Company-E8A0BF?style=flat-square&labelColor=1F1420)&ensp;
-![Timezone](https://img.shields.io/badge/Timezone-UTC%2B7-3A2230?style=flat-square&labelColor=1F1420)
+![Timezone](https://img.shields.io/badge/Timezone-UTC%2B7-3A2230?style=flat-square&labelColor=1F1420)&ensp;
+![Profile views](https://komarev.com/ghpvc/?username=uyenne06&color=B4637F&style=flat-square&label=Profile+views)
 
 <br/>
 
 *"Small details make the difference between an interface that works and one that people love."*
 
+<br/>
+
+**[🌸 About](#about)** &nbsp;·&nbsp; **[💼 Experience](#experience)** &nbsp;·&nbsp; **[🚀 Projects](#projects)** &nbsp;·&nbsp; **[🛠️ Stack](#stack)** &nbsp;·&nbsp; **[📊 Stats](#github-stats)**
+
 </div>
 
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F1420,50:B4637F,100:1F1420&height=2" width="100%"/>
 
 <br/>
 
@@ -37,6 +42,16 @@ Software Engineering student at **FPT University HCMC** and **Frontend Developer
 At work I contribute to **BMT AI Construction**, a construction-intelligence SaaS platform, where I turn product designs into responsive, accessible pages backed by a typed data layer and a separate .NET REST API. As a member of the **HKBDU** team I work on university team projects such as Pegaxus and Meetly. Outside work I also build my own projects to sharpen the fundamentals — from component libraries and end-to-end tests to Java unit testing with TDD.
 
 I care about the details users notice: spacing, states, theming, localization — and code that stays readable as the product grows.
+
+```ts
+const uyen = {
+  role: "Frontend Developer Intern @ VNZ Company",
+  studying: "Software Engineering @ FPT University HCMC",
+  stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+  caresAbout: ["spacing", "states", "theming", "localization"],
+  openTo: ["Frontend Opportunities", "Team Projects", "UI Collaboration"],
+} as const;
+```
 
 <br/>
 
@@ -51,7 +66,7 @@ I care about the details users notice: spacing, states, theming, localization �
 
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F1420,50:B4637F,100:1F1420&height=2" width="100%"/>
 
 <br/>
 
@@ -75,7 +90,7 @@ Building the frontend of the company's construction-intelligence product in a re
 
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F1420,50:B4637F,100:1F1420&height=2" width="100%"/>
 
 <br/>
 
@@ -90,11 +105,38 @@ Building the frontend of the company's construction-intelligence product in a re
 
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F1420,50:B4637F,100:1F1420&height=2" width="100%"/>
 
 <br/>
 
 ## Projects
+
+<div align="center">
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<h3>🐎 Pegaxus</h3>
+<p>Cross-border racehorse logistics platform</p>
+<p><code>React 19</code> <code>MapLibre GL</code></p>
+<a href="https://github.com/HKBDU/pegaxus-fe"><b>View repo →</b></a>
+</td>
+<td width="33%" align="center" valign="top">
+<h3>📅 Meetly</h3>
+<p>Real-time group scheduling with a live heatmap</p>
+<p><code>React</code> <code>SignalR</code></p>
+<a href="https://github.com/HKBDU/Meetly"><b>View repo →</b></a>
+</td>
+<td width="33%" align="center" valign="top">
+<h3>🏗️ SAVICO AI</h3>
+<p>From a land photo to AI-generated construction documents</p>
+<p><code>Next.js 16</code> <code>Tailwind v4</code></p>
+<a href="https://github.com/uyenne06/savico-ai"><b>View repo →</b></a>
+</td>
+</tr>
+</table>
+
+</div>
 
 ### Team Projects · [HKBDU](https://github.com/HKBDU)
 
@@ -106,6 +148,19 @@ Building the frontend of the company's construction-intelligence product in a re
 - **[SAVICO AI](https://github.com/uyenne06/savico-ai)** · `Next.js 16` `React 19` `TypeScript` `Tailwind CSS v4`: An AI tool where users **photograph a land plot, enter their requirements and receive AI-generated drawings, renderings, cost estimates and construction documents**. Built around a three-step flow (input → estimate → construction documents), plus a home page, knowledge library, guide and personal dashboard — 11 screens in total. Talks to a separate .NET REST API, supports light / dark themes and Vietnamese / English. I maintain the [preview deployment](https://github.com/uyenne06/savico-ai-preview) repository.
 - **[RitualCatalog](https://github.com/uyenne06/RitualCatalog)** · `React` `TypeScript` `Vite` `shadcn/ui` `Playwright`: Catalog web app with component-driven UI, **end-to-end tests with Playwright**, a GitHub Actions workflow and continuous deployment on Vercel. [Live demo](https://ritual-catalog-rosy.vercel.app) <!-- TODO: thêm 1 câu catalog này về gì -->
 
+<details>
+<summary><b>✨ SAVICO AI · how the three-step flow works</b></summary>
+
+<br/>
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#FBE4EE','primaryTextColor':'#1F1420','primaryBorderColor':'#B4637F','lineColor':'#B4637F'}}}%%
+flowchart LR
+    A["📸 Input<br/>land photo + requirements"] --> B["💰 Estimate"] --> C["📐 Construction documents"]
+```
+
+</details>
+
 ### Engineering Practice
 
 - **[Math Utility](https://github.com/uyenne06/math-util)** · `Java` `Maven` `JUnit` `GitHub Actions`: A Maven project that re-implements part of the standard JDK math library, developed with **Test-Driven Development (TDD)** and **Data-Driven Testing (DDT)** in JUnit, with automated test runs on every push through a CI pipeline.
@@ -113,7 +168,7 @@ Building the frontend of the company's construction-intelligence product in a re
 
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F1420,50:B4637F,100:1F1420&height=2" width="100%"/>
 
 <br/>
 
@@ -133,7 +188,7 @@ Areas of focus: `Component Architecture` &nbsp;`Design Systems` &nbsp;`Responsiv
 
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F1420,50:B4637F,100:1F1420&height=2" width="100%"/>
 
 <br/>
 
@@ -141,7 +196,21 @@ Areas of focus: `Component Architecture` &nbsp;`Design Systems` &nbsp;`Responsiv
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,html,css,java,maven,git,github,githubactions,vercel,idea&theme=dark&perline=15" />
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1F1420?style=for-the-badge&logo=typescript&logoColor=E8A0BF"/>
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1F1420?style=for-the-badge&logo=javascript&logoColor=E8A0BF"/>
+<img alt="React" src="https://img.shields.io/badge/React-1F1420?style=for-the-badge&logo=react&logoColor=E8A0BF"/>
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-1F1420?style=for-the-badge&logo=nextdotjs&logoColor=E8A0BF"/>
+<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-1F1420?style=for-the-badge&logo=tailwindcss&logoColor=E8A0BF"/>
+<img alt="Vite" src="https://img.shields.io/badge/Vite-1F1420?style=for-the-badge&logo=vite&logoColor=E8A0BF"/>
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-1F1420?style=for-the-badge&logo=html5&logoColor=E8A0BF"/>
+<img alt="CSS" src="https://img.shields.io/badge/CSS-1F1420?style=for-the-badge&logo=css&logoColor=E8A0BF"/>
+<img alt="Java" src="https://img.shields.io/badge/Java-1F1420?style=for-the-badge&logo=openjdk&logoColor=E8A0BF"/>
+<img alt="Maven" src="https://img.shields.io/badge/Maven-1F1420?style=for-the-badge&logo=apachemaven&logoColor=E8A0BF"/>
+<img alt="Git" src="https://img.shields.io/badge/Git-1F1420?style=for-the-badge&logo=git&logoColor=E8A0BF"/>
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-1F1420?style=for-the-badge&logo=github&logoColor=E8A0BF"/>
+<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-1F1420?style=for-the-badge&logo=githubactions&logoColor=E8A0BF"/>
+<img alt="Vercel" src="https://img.shields.io/badge/Vercel-1F1420?style=for-the-badge&logo=vercel&logoColor=E8A0BF"/>
+<img alt="IntelliJ IDEA" src="https://img.shields.io/badge/IntelliJ_IDEA-1F1420?style=for-the-badge&logo=intellijidea&logoColor=E8A0BF"/>
 
 <br/><br/>
 
@@ -161,7 +230,7 @@ Areas of focus: `Component Architecture` &nbsp;`Design Systems` &nbsp;`Responsiv
 
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F1420,50:B4637F,100:1F1420&height=2" width="100%"/>
 
 <br/>
 
@@ -174,7 +243,7 @@ Areas of focus: `Component Architecture` &nbsp;`Design Systems` &nbsp;`Responsiv
 
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F1420,50:B4637F,100:1F1420&height=2" width="100%"/>
 
 <br/>
 
@@ -191,11 +260,22 @@ Areas of focus: `Component Architecture` &nbsp;`Design Systems` &nbsp;`Responsiv
 
 <img width="46%" src="https://streak-stats.demolab.com?user=uyenne06&hide_border=true&background=1F1420&ring=E8A0BF&fire=E8A0BF&currStreakLabel=E8A0BF&sideLabels=D9B3C4&stroke=4A2338&dates=9C7A8B&sideNums=FBE4EE&currStreakNum=FBE4EE"/>
 
+<br/><br/>
+
+<img width="95%" alt="3D contribution chart with commits, issues, pull requests and reviews" src="./profile-3d-contrib/profile-customize.svg"/>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uyenne06/uyenne06/output/snake-dark.svg"/>
+  <img width="95%" alt="Contribution snake" src="https://raw.githubusercontent.com/uyenne06/uyenne06/output/snake.svg"/>
+</picture>
+
 </div>
 
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F1420,50:B4637F,100:1F1420&height=2" width="100%"/>
 
 <br/>
 
