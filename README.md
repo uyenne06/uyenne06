@@ -23,9 +23,6 @@
 
 *"Small details make the difference between an interface that works and one that people love."*
 
-<br/>
-
-**[🌸 About](#about)** &nbsp;·&nbsp; **[💼 Experience](#experience)** &nbsp;·&nbsp; **[🚀 Projects](#projects)** &nbsp;·&nbsp; **[🛠️ Stack](#stack)** &nbsp;·&nbsp; **[📊 Stats](#github-stats)**
 
 </div>
 
@@ -218,12 +215,6 @@ Areas of focus: `Component Architecture` &nbsp;`Design Systems` &nbsp;`Responsiv
 
 <img width="95%" alt="3D contribution chart with commits, issues, pull requests and reviews" src="./profile-3d-contrib/profile-customize.svg"/>
 
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uyenne06/uyenne06/output/snake-dark.svg"/>
-  <img width="95%" alt="Contribution snake" src="https://raw.githubusercontent.com/uyenne06/uyenne06/output/snake.svg"/>
-</picture>
 
 </div>
 
