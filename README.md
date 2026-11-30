@@ -39,7 +39,7 @@
 
 Software Engineering student at **FPT University HCMC** and **Frontend Developer Intern at VNZ Company**. I build modern, production-grade web interfaces with **Next.js, React and TypeScript**, focusing on clean component architecture, consistent design systems and smooth user experiences.
 
-At work I contribute to **BMT AI Construction**, a construction-intelligence SaaS platform, where I turn product designs into responsive, accessible pages backed by a typed data layer and a separate .NET REST API. As a member of the **HKBDU** team I work on university team projects such as Pegaxus and Meetly. Outside work I also build my own projects to sharpen the fundamentals — from component libraries and end-to-end tests to Java unit testing with TDD.
+At work I contribute to a private web product under a confidentiality agreement, turning designs into responsive, accessible interfaces. As a member of the **HKBDU** team I work on university team projects such as Pegaxus and Meetly. Outside work I also build my own projects to sharpen the fundamentals — from component libraries and end-to-end tests to Java unit testing with TDD.
 
 I care about the details users notice: spacing, states, theming, localization — and code that stays readable as the product grows.
 
@@ -47,10 +47,10 @@ I care about the details users notice: spacing, states, theming, localization �
 
 <div align="center">
 
-| &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; |
-|:---:|:---:|:---:|:---:|:---:|
-| **7** | **5+** | **2** | **TDD** | **CI/CD** |
-| Public Repositories | React / Next.js Products | Organizations | Unit Testing Practice | GitHub Actions |
+| &nbsp; | &nbsp; | &nbsp; | &nbsp; |
+|:---:|:---:|:---:|:---:|
+| **5+** | **2** | **TDD** | **CI/CD** |
+| React / Next.js Products | Organizations | Unit Testing Practice | GitHub Actions |
 
 </div>
 
@@ -62,21 +62,12 @@ I care about the details users notice: spacing, states, theming, localization �
 
 ## Experience
 
-**Frontend Developer Intern** · [VNZ Company (vnzdna technology)](https://github.com/TaskCoper)<br/>
+**Frontend Developer Intern** · VNZ Company (vnzdna technology)<br/>
 `06/2026 – Present` · Ho Chi Minh City
 
-Building the frontend of the company's construction-intelligence product in a real product team, from UI implementation and API integration to code review and release.
+Working in a real product team on a private project, from UI implementation and API integration to code review and release.
 
-| Project | Contribution | Stack |
-|:---|:---|:---|
-| **[BMT AI Construction](https://github.com/TaskCoper/bmt-fe)** | Frontend for a construction-intelligence SaaS. Feature modules include landing, auth, dashboard, projects, estimates, library, AI chatbot, CMS, user management, profile and settings. Built on a shared design-token system with light / dark / system themes and Vietnamese / English localization. Mock auth and mock API flags allow development without the backend. | `Next.js 16` `React 19` `TypeScript` `Tailwind CSS v4` `shadcn/ui` `TanStack Query` `Zustand` |
-
-**Key practices on the team**
-- Feature-based module structure with shared UI primitives (shadcn/ui, Radix UI, CVA)
-- Server state with **TanStack Query**, client state with **Zustand**, networking through **Axios**
-- Type-safe forms with **React Hook Form + Zod**, and environment variables validated with Zod at startup
-- Internationalization with **next-intl**, theming with **next-themes**, notifications with **Sonner**
-- Quality gates through `lint`, `typecheck` and `format` scripts before every merge
+> 🔒 Project name, features and source code are confidential.
 
 <br/>
 
@@ -88,9 +79,9 @@ Building the frontend of the company's construction-intelligence product in a re
 
 | | Role | Organization | Note |
 |:---|:---|:---|:---|
-| **Frontend Developer Intern** | Software Engineering | [VNZ Company · vnzdna technology](https://github.com/TaskCoper) | BMT AI Construction · Next.js product team |
+| **Frontend Developer Intern** | Software Engineering | VNZ Company · vnzdna technology | Private product team |
 | **Team Member** | Team Organization | [HKBDU](https://github.com/HKBDU) | Pegaxus · Meetly |
-| **Frontend Developer** | Team Project | SAVICO AI | AI-powered construction planning interface · Preview deployment |
+| **Frontend Developer** | Team Project | Private | Confidential web project |
 | **Student** | B.Sc. Software Engineering | FPT University · Ho Chi Minh City | In Progress |
 
 <br/>
@@ -118,10 +109,10 @@ Building the frontend of the company's construction-intelligence product in a re
 <a href="https://github.com/HKBDU/Meetly"><b>View repo →</b></a>
 </td>
 <td width="33%" align="center" valign="top">
-<h3>🏗️ SAVICO AI</h3>
-<p>From a land photo to AI-generated construction documents</p>
-<p><code>Next.js 16</code> <code>Tailwind v4</code></p>
-<a href="https://github.com/uyenne06/savico-ai"><b>View repo →</b></a>
+<h3>🔒 Private Project</h3>
+<p>Frontend work on a confidential web product</p>
+<p><code>Next.js</code> <code>TypeScript</code></p>
+<sub>Source not public</sub>
 </td>
 </tr>
 </table>
@@ -135,7 +126,7 @@ Building the frontend of the company's construction-intelligence product in a re
 
 ### Product Work
 
-- **[SAVICO AI](https://github.com/uyenne06/savico-ai)** · `Next.js 16` `React 19` `TypeScript` `Tailwind CSS v4`: An AI tool where users **photograph a land plot, enter their requirements and receive AI-generated drawings, renderings, cost estimates and construction documents**. Built around a three-step flow (input → estimate → construction documents), plus a home page, knowledge library, guide and personal dashboard — 11 screens in total. Talks to a separate .NET REST API, supports light / dark themes and Vietnamese / English. I maintain the [preview deployment](https://github.com/uyenne06/savico-ai-preview) repository.
+- **Private Project** 🔒 · `Next.js` `React` `TypeScript` `Tailwind CSS`: I have worked on the frontend of a private web product. Its name, details and source code are confidential.
 - **[RitualCatalog](https://github.com/uyenne06/RitualCatalog)** · `React` `TypeScript` `Vite` `shadcn/ui` `Playwright`: Catalog web app with component-driven UI, **end-to-end tests with Playwright**, a GitHub Actions workflow and continuous deployment on Vercel. [Live demo](https://ritual-catalog-rosy.vercel.app) <!-- TODO: thêm 1 câu catalog này về gì -->
 
 ### Engineering Practice
@@ -199,7 +190,7 @@ Areas of focus: `Component Architecture` &nbsp;`Design Systems` &nbsp;`Responsiv
 
 ## Currently
 
-- Building frontend features for **BMT AI Construction** at **VNZ Company**
+- Building frontend features for a private project at **VNZ Company**
 - Deepening my skills in **Next.js App Router**, server state and design systems
 - Writing more **automated tests** for the interfaces I ship
 - Learning **UI/UX principles** to design, not just implement
@@ -214,7 +205,7 @@ Areas of focus: `Component Architecture` &nbsp;`Design Systems` &nbsp;`Responsiv
 
 <div align="center">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=uyenne06&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=1F1420&title_color=E8A0BF&icon_color=E8A0BF&text_color=F2DCE6&ring_color=E8A0BF"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=uyenne06&hide=stars,prs&show=reviews&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=1F1420&title_color=E8A0BF&icon_color=E8A0BF&text_color=F2DCE6&ring_color=E8A0BF"/>
 <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=uyenne06&layout=compact&langs_count=6&hide_border=true&bg_color=1F1420&title_color=E8A0BF&text_color=F2DCE6"/>
 
 </div>
