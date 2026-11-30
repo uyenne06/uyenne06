@@ -2,15 +2,15 @@
   "type": "normal",
   "backgroundColor": "#0D1117",
   "foregroundColor": "#C9D1D9",
-  "strongColor": "#E6EDF3",
+  "strongColor": "#D8A7BB",
   "weakColor": "#8B949E",
-  "radarColor": "#8B949E",
+  "radarColor": "#C58CA3",
   "growingAnimation": true,
   "contribColors": [
     "#21262D",
-    "#3D444D",
-    "#656C76",
-    "#9198A1",
-    "#C9A0B1"
+    "#5A404C",
+    "#8A596D",
+    "#B6728E",
+    "#DC9DB5"
   ]
 }
