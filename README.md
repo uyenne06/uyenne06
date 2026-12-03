@@ -17,7 +17,6 @@
 ![University](https://img.shields.io/badge/University-FPT_University-3A2230?style=flat-square&labelColor=1F1420)&ensp;
 ![Now](https://img.shields.io/badge/Now-Frontend_Intern_%40_VNZ_Company-E8A0BF?style=flat-square&labelColor=1F1420)&ensp;
 ![Timezone](https://img.shields.io/badge/Timezone-UTC%2B7-3A2230?style=flat-square&labelColor=1F1420)&ensp;
-![Profile views](https://komarev.com/ghpvc/?username=uyenne06&color=B4637F&style=flat-square&label=Profile+views)
 
 <br/>
 
